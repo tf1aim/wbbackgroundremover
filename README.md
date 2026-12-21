@@ -1,7 +1,9 @@
 # Background Remover
 
-Remove the background from an image and get it back as a transparent PNG.
-Logos, icons, screenshots and photos.
+Remove the background from an image and get a transparent PNG. Logos and
+graphics are cut out by their colour. In photos, an AI model finds the
+subject. Everything runs in your browser or locally on your computer, so your
+images are never uploaded to a server.
 
 - **Two engines, chosen per image.** Logos and graphics on a plain background
   are removed **by colour, exactly**, with no AI: crisp edges, no halo, white

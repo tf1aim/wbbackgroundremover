@@ -1,7 +1,7 @@
 {
   "name": "@wingbackcloud/background-remover",
   "version": "0.1.0",
-  "description": "Remove the background from an image: exact colour removal for logos and graphics, a segmentation model with full-resolution edge refinement for photos. No dependencies, runs in the browser and in Node.",
+  "description": "Remove the background from an image and get a transparent PNG. Logos and graphics are cut out by their colour. In photos, an AI model finds the subject. Everything runs in your browser or locally on your computer, so your images are never uploaded to a server.",
   "license": "MIT",
   "type": "module",
   "sideEffects": false,
