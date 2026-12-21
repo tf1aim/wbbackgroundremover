@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.2 (2026-12-21)
+
+Documentation only; the code is unchanged.
+
+- The npm description is shortened to fit npm's limit of 255 characters
+  ("locally" instead of "locally on your computer"); 0.1.1's was cut off.
+  GitHub and the README keep the full wording.
+
 ## 0.1.1 (2026-12-21)
 
 Documentation only; the code is unchanged.
