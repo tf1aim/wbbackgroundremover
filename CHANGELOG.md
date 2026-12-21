@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.1 (2026-12-21)
+
+Documentation only; the code is unchanged.
+
+- New package description on npm: what the tool does in plain words, and
+  that images are never uploaded. The library's description no longer
+  mentions edge refinement, which was removed before 0.1.0 (D-09).
+- Docs: `docs/ALGORITHM.md` (how both engines work) and
+  `docs/DEVELOPMENT.md` (how 0.1.0 was built and measured).
+
 ## 0.1.0 (2026-12-21)
 
 First release.
