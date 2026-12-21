@@ -1,0 +1,72 @@
+{
+  "name": "@wingbackcloud/background-remover-cli",
+  "version": "0.1.0",
+  "description": "Command line for @wingbackcloud/background-remover: remove the background from image files.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "background-remover": "./dist/cli.js"
+  },
+  "main": "./dist/node.js",
+  "types": "./dist/node.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/node.d.ts",
+      "import": "./dist/node.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json && chmod +x dist/cli.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "prepack": "cp ../../LICENSE ./LICENSE && pnpm build"
+  },
+  "dependencies": {
+    "@wingbackcloud/background-remover": "workspace:^",
+    "jpeg-js": "^0.4.4",
+    "pngjs": "^7.0.0"
+  },
+  "peerDependencies": {
+    "onnxruntime-node": ">=1.20.0"
+  },
+  "peerDependenciesMeta": {
+    "onnxruntime-node": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/pngjs": "^6.0.5",
+    "onnxruntime-node": "^1.22.0"
+  },
+  "keywords": [
+    "background",
+    "remove background",
+    "transparent",
+    "cli",
+    "png",
+    "jpeg"
+  ],
+  "homepage": "https://wingback.cloud/backgroundremover/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tfoneaim/wbbackgroundremover.git",
+    "directory": "packages/cli"
+  },
+  "bugs": {
+    "url": "https://github.com/tfoneaim/wbbackgroundremover/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Wingback Portal Co."
+}

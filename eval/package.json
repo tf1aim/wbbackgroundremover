@@ -1,0 +1,20 @@
+{
+  "name": "wbbg-eval",
+  "private": true,
+  "description": "Quality evaluation for the background remover: builds the test set, runs both engines, measures against ground truth and writes a comparison page. Not published.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "eval": "node --experimental-strip-types src/run.ts"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@wingbackcloud/background-remover": "workspace:^",
+    "jpeg-js": "^0.4.4",
+    "onnxruntime-node": "^1.22.0",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/pngjs": "^6.0.5"
+  }
+}

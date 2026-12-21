@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.DS_Store
+# Copied from the root LICENSE when a package is packed for npm
+packages/*/LICENSE
+# Evaluation output and downloaded images (see eval/README.md)
+eval/.out*/
+eval/.cache/
+# Model files are large and are fetched, never committed
+*.onnx

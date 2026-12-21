@@ -1,0 +1,25 @@
+{
+  "name": "wbbackgroundremover",
+  "private": true,
+  "description": "Remove the background from an image. Workspace root for @wingbackcloud/background-remover and its CLI.",
+  "license": "MIT",
+  "packageManager": "pnpm@9.15.9",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "pnpm -r --filter \"./packages/*\" build",
+    "typecheck": "pnpm build && pnpm -r --filter \"./packages/*\" typecheck",
+    "test": "pnpm build && pnpm -r --filter \"./packages/*\" test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "check": "pnpm format:check && pnpm typecheck && pnpm -r --filter \"./packages/*\" test",
+    "eval": "pnpm build && pnpm --filter wbbg-eval run eval"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "prettier": "^3.4.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.0"
+  }
+}
