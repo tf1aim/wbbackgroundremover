@@ -80,8 +80,10 @@ pnpm --filter @wingbackcloud/background-remover test:browser   # Chromium, Firef
 pnpm eval             # quality evaluation, see eval/README.md
 ```
 
-Docs: [design decisions](docs/DECISIONS.md) ·
-[evaluation results](docs/EVALUATION.md) · [changelog](CHANGELOG.md) ·
+Docs: [how it works](docs/ALGORITHM.md) ·
+[design decisions](docs/DECISIONS.md) ·
+[evaluation results](docs/EVALUATION.md) ·
+[how it was built](docs/DEVELOPMENT.md) · [changelog](CHANGELOG.md) ·
 [contributing](CONTRIBUTING.md)
 
 ## Licence and credits
