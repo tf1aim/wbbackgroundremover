@@ -44,11 +44,11 @@
   "homepage": "https://wingback.cloud/backgroundremover/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/tfoneaim/wbbackgroundremover.git",
+    "url": "git+https://github.com/tf1aim/wbbackgroundremover.git",
     "directory": "packages/background-remover"
   },
   "bugs": {
-    "url": "https://github.com/tfoneaim/wbbackgroundremover/issues"
+    "url": "https://github.com/tf1aim/wbbackgroundremover/issues"
   },
   "engines": {
     "node": ">=18"
